@@ -59,4 +59,4 @@ LandingPro/
 
 ## Autor y licencia
 
-Desarrollado por José Andrés Dávila L. 2026. Licencia MIT (ver LICENSE): uso libre con atribución al autor.
+Desarrollado por José Andrés Dávila L. 2026. Licencia MIT (ver `LICENSE`): uso libre con atribución al autor.
